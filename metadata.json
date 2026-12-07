@@ -1,0 +1,8 @@
+{
+  "name": "FieldMind",
+  "description": "Smart Crop Recommendation System powered by Random Forest soil-climate classification, agronomic catalog, and farm analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
